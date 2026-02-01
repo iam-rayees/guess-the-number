@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Number Guess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <div class="game-card">
+            <h1>GUESS IT</h1>
+            <p class="subtitle">Find the number between 0 and 101</p>
+
+            <div class="input-group">
+                <input type="number" id="userGuess" placeholder="#" min="0" max="101" autofocus autocomplete="off">
+            </div>
+
+            <button id="guessBtn" class="btn-primary">Submit Guess</button>
+            <button id="restartBtn" class="btn-secondary" style="display: none;">Play Again</button>
+
+            <div id="message"></div>
+
+            <div class="stats">
+                <div>Attempts: <span id="attempts" class="stat-val">0</span></div>
+            </div>
+
+            <div class="credits">
+                <p>Designed by <span class="highlight">Mohd Rayees</span></p>
+                <p class="sub-credit">DevOps and Cloud Engineer</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
